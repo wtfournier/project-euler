@@ -6,6 +6,6 @@ Solutions to Project Euler problems for learning and practice.
 - Python 3
 
 ## Structure
-- `solutions/python/` – individual problem solutions
+- `solutions/` – individual problem solutions
 - `utils/` – helper functions
 - `tests/` – unit tests for helpers
