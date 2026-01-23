@@ -8,4 +8,5 @@ Solutions to Project Euler problems for learning and practice.
 ## Structure
 - `solutions/` – individual problem solutions
 - `utils/` – helper functions
+- `templates/` – for consistency 
 - `tests/` – unit tests for helpers
